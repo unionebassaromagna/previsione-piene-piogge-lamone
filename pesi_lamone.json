@@ -1,0 +1,268 @@
+{
+  "basin": "Fiume Lamone (Lamone + Marzeno)",
+  "method": "IDW",
+  "power": 2.0,
+  "k_nearest": 4,
+  "spacing_m": 500.0,
+  "min_dist_m": 100.0,
+  "crs": "EPSG:25832",
+  "basin_area_km2": 519.49,
+  "grid_points": 2082,
+  "weights": {
+    "Marradi": 0.117435,
+    "Lodolone": 0.10579,
+    "Tredozio": 0.101548,
+    "S. Cassiano sul Lamone": 0.093416,
+    "Casaglia": 0.08326,
+    "Rontana": 0.078346,
+    "Monte Romano": 0.070849,
+    "Pratacci": 0.066873,
+    "Trebbio": 0.065111,
+    "Modigliana Arpa": 0.06422,
+    "Faenza": 0.039373,
+    "Tebano": 0.024252,
+    "Palazzuolo sul Senio": 0.0232,
+    "Monte Albano": 0.020175,
+    "Vallicelle": 0.011224,
+    "Castrocaro": 0.010182,
+    "Bibbiana": 0.005544,
+    "Casola Valsenio": 0.005159,
+    "Premilcuore": 0.004896,
+    "Rocca San Casciano Meteo": 0.003661,
+    "Ponte Braldo": 0.00353,
+    "Barco": 0.000772,
+    "Imola Mario Neri": 0.000519,
+    "Monte Grosso": 0.000408,
+    "Santerno Senio 2": 0.000258
+  },
+  "subbasins": {
+    "Lamone": {
+      "area_km2": 288.72,
+      "grid_points": 1155,
+      "weights": {
+        "Marradi": 0.186351,
+        "Casaglia": 0.149463,
+        "S. Cassiano sul Lamone": 0.128094,
+        "Rontana": 0.119673,
+        "Monte Romano": 0.110378,
+        "Pratacci": 0.062923,
+        "Palazzuolo sul Senio": 0.04182,
+        "Faenza": 0.039944,
+        "Tebano": 0.037474,
+        "Monte Albano": 0.036366,
+        "Lodolone": 0.029749,
+        "Tredozio": 0.019233,
+        "Bibbiana": 0.009993,
+        "Casola Valsenio": 0.0093,
+        "Modigliana Arpa": 0.008127,
+        "Trebbio": 0.007213,
+        "Barco": 0.001391,
+        "Imola Mario Neri": 0.000936,
+        "Ponte Braldo": 0.000498,
+        "Premilcuore": 0.00048,
+        "Santerno Senio 2": 0.000464,
+        "Granarolo Faentino": 0.000132
+      }
+    },
+    "Marzeno": {
+      "area_km2": 230.77,
+      "grid_points": 922,
+      "weights": {
+        "Tredozio": 0.204726,
+        "Lodolone": 0.199292,
+        "Trebbio": 0.139057,
+        "Modigliana Arpa": 0.134699,
+        "Pratacci": 0.070218,
+        "S. Cassiano sul Lamone": 0.051349,
+        "Faenza": 0.038575,
+        "Marradi": 0.030598,
+        "Rontana": 0.027074,
+        "Vallicelle": 0.025074,
+        "Castrocaro": 0.022719,
+        "Monte Romano": 0.022316,
+        "Premilcuore": 0.009938,
+        "Rocca San Casciano Meteo": 0.008193,
+        "Tebano": 0.007532,
+        "Ponte Braldo": 0.007094,
+        "Monte Grosso": 0.000934,
+        "Casaglia": 0.000614
+      }
+    },
+    "Alto Lamone": {
+      "area_km2": 129.33,
+      "grid_points": 515,
+      "weights": {
+        "Marradi": 0.359967,
+        "Casaglia": 0.335172,
+        "Pratacci": 0.141105,
+        "Palazzuolo sul Senio": 0.0756,
+        "Monte Romano": 0.029344,
+        "Tredozio": 0.02416,
+        "Bibbiana": 0.019603,
+        "S. Cassiano sul Lamone": 0.010651,
+        "Barco": 0.00312,
+        "Premilcuore": 0.001076,
+        "Monte Faggiola": 0.000201
+      }
+    },
+    "Medio-Alto Lamone": {
+      "area_km2": 214.02,
+      "grid_points": 859,
+      "weights": {
+        "Marradi": 0.250542,
+        "Casaglia": 0.200947,
+        "S. Cassiano sul Lamone": 0.157972,
+        "Monte Romano": 0.147596,
+        "Pratacci": 0.084597,
+        "Palazzuolo sul Senio": 0.056225,
+        "Tredozio": 0.025859,
+        "Rontana": 0.023287,
+        "Monte Albano": 0.018657,
+        "Bibbiana": 0.013435,
+        "Modigliana Arpa": 0.009115,
+        "Casola Valsenio": 0.004983,
+        "Trebbio": 0.004148,
+        "Barco": 0.001871,
+        "Premilcuore": 0.000645,
+        "Monte Faggiola": 0.000121
+      }
+    }
+  },
+  "gauges": [
+    {
+      "station_id": "Barco",
+      "lat": 44.06085,
+      "lon": 11.39765
+    },
+    {
+      "station_id": "Bibbiana",
+      "lat": 44.12973,
+      "lon": 11.5135
+    },
+    {
+      "station_id": "Casaglia",
+      "lat": 44.03811,
+      "lon": 11.51757
+    },
+    {
+      "station_id": "Casola Valsenio",
+      "lat": 44.22714,
+      "lon": 11.63234
+    },
+    {
+      "station_id": "Castrocaro",
+      "lat": 44.17012,
+      "lon": 11.9494
+    },
+    {
+      "station_id": "Faenza",
+      "lat": 44.28688,
+      "lon": 11.89148
+    },
+    {
+      "station_id": "Granarolo Faentino",
+      "lat": 44.36161,
+      "lon": 11.92193
+    },
+    {
+      "station_id": "Imola Mario Neri",
+      "lat": 44.3332,
+      "lon": 11.74953
+    },
+    {
+      "station_id": "Lodolone",
+      "lat": 44.19758,
+      "lon": 11.87488
+    },
+    {
+      "station_id": "Marradi",
+      "lat": 44.07741,
+      "lon": 11.61388
+    },
+    {
+      "station_id": "Modigliana Arpa",
+      "lat": 44.12022,
+      "lon": 11.80825
+    },
+    {
+      "station_id": "Monte Albano",
+      "lat": 44.22432,
+      "lon": 11.67342
+    },
+    {
+      "station_id": "Monte Faggiola",
+      "lat": 44.1444,
+      "lon": 11.49666
+    },
+    {
+      "station_id": "Monte Grosso",
+      "lat": 44.07186,
+      "lon": 11.87238
+    },
+    {
+      "station_id": "Monte Romano",
+      "lat": 44.13487,
+      "lon": 11.65293
+    },
+    {
+      "station_id": "Palazzuolo sul Senio",
+      "lat": 44.11647,
+      "lon": 11.54608
+    },
+    {
+      "station_id": "Ponte Braldo",
+      "lat": 44.26279,
+      "lon": 11.99295
+    },
+    {
+      "station_id": "Pratacci",
+      "lat": 44.00237,
+      "lon": 11.66536
+    },
+    {
+      "station_id": "Premilcuore",
+      "lat": 43.98494,
+      "lon": 11.78709
+    },
+    {
+      "station_id": "Rocca San Casciano Meteo",
+      "lat": 44.05597,
+      "lon": 11.84312
+    },
+    {
+      "station_id": "Rontana",
+      "lat": 44.22699,
+      "lon": 11.73784
+    },
+    {
+      "station_id": "S. Cassiano sul Lamone",
+      "lat": 44.14833,
+      "lon": 11.69139
+    },
+    {
+      "station_id": "Santerno Senio 2",
+      "lat": 44.36821,
+      "lon": 11.83876
+    },
+    {
+      "station_id": "Tebano",
+      "lat": 44.29424,
+      "lon": 11.78295
+    },
+    {
+      "station_id": "Trebbio",
+      "lat": 44.13697,
+      "lon": 11.83716
+    },
+    {
+      "station_id": "Tredozio",
+      "lat": 44.082,
+      "lon": 11.74533
+    },
+    {
+      "station_id": "Vallicelle",
+      "lat": 44.02939,
+      "lon": 11.8049
+    }
+  ]
+}
